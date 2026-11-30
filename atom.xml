@@ -4,7 +4,14 @@
   <link href="https://xlrl.github.io/model-prices/"/>
   <link href="https://xlrl.github.io/model-prices/atom.xml" rel="self"/>
   <id>https://xlrl.github.io/model-prices/</id>
-  <updated>2026-11-29T11:00:05Z</updated>
+  <updated>2026-11-30T11:00:05Z</updated>
+  <entry>
+    <title>Model changes – 2026-11-30 (12 models)</title>
+    <link href="https://xlrl.github.io/model-prices/"/>
+    <id>tag:model-prices,2026-11-30:2026-11-30T11:00:05</id>
+    <updated>2026-11-30T11:00:05Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;- openrouter/inclusionai/ling-3.0-tiny: removed — was input $0.015, output $0.045 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/nvidia/nemotron-3.5-content-safety: removed — was input $0.2, output $0.2 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/z-ai/glm-5.2:batch: removed — was input $0.322, output $0.989 (per Mtok)&lt;/li&gt;&lt;li&gt;- requesty/nebius/qwen/qwen3-235b-a22b-instruct-2507: removed — was input $0.2, output $0.6 (per Mtok)&lt;/li&gt;&lt;li&gt;- requesty/runware/gpt-oss-120b: removed — was input $0.032, output $0.14 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/deepseek/deepseek-v4-pro: input $0.89 → $0.888188, output $1.5069 → $1.5069 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/google/gemma-4-26b-a4b-it: input $0.0675 → $0.09, output $0.225 → $0.3 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/nvidia/nemotron-3.5-lightning: input $0.05 → $0.07, output $0.2 → $0.2 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/z-ai/glm-4.7: input $0.6 → $0.4, output $2.2 → $1.75 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/z-ai/glm-5.3-flash: input $0.15 → $0.0356, output $0.5 → $0.0815 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/~deepseek/deepseek-v4-flash-latest: input $0.04532 → $0.0456, output $0.13596 → $0.27 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/~z-ai/glm-latest: input $0.0699 → $0.0698, output $1.4 → $1.32 (per Mtok)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Model changes – 2026-11-29 (55 models)</title>
     <link href="https://xlrl.github.io/model-prices/"/>

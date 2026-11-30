@@ -4,7 +4,14 @@
   <title>Model price history</title>
   <link>https://xlrl.github.io/model-prices/</link>
   <description>Price changes tracked for LLM API models.</description>
-  <lastBuildDate>Sun, 29 Nov 2026 11:00:05 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 11:00:05 +0000</lastBuildDate>
+  <item>
+    <title>Model changes – 2026-11-30 (12 models)</title>
+    <link>https://xlrl.github.io/model-prices/</link>
+    <guid isPermaLink="false">model-prices-2026-11-30T11:00:05</guid>
+    <pubDate>Mon, 30 Nov 2026 11:00:05 +0000</pubDate>
+    <description><![CDATA[<ul><li>- openrouter/inclusionai/ling-3.0-tiny: removed — was input $0.015, output $0.045 (per Mtok)</li><li>- openrouter/nvidia/nemotron-3.5-content-safety: removed — was input $0.2, output $0.2 (per Mtok)</li><li>- openrouter/z-ai/glm-5.2:batch: removed — was input $0.322, output $0.989 (per Mtok)</li><li>- requesty/nebius/qwen/qwen3-235b-a22b-instruct-2507: removed — was input $0.2, output $0.6 (per Mtok)</li><li>- requesty/runware/gpt-oss-120b: removed — was input $0.032, output $0.14 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-pro: input $0.89 → $0.888188, output $1.5069 → $1.5069 (per Mtok)</li><li>openrouter/google/gemma-4-26b-a4b-it: input $0.0675 → $0.09, output $0.225 → $0.3 (per Mtok)</li><li>openrouter/nvidia/nemotron-3.5-lightning: input $0.05 → $0.07, output $0.2 → $0.2 (per Mtok)</li><li>openrouter/z-ai/glm-4.7: input $0.6 → $0.4, output $2.2 → $1.75 (per Mtok)</li><li>openrouter/z-ai/glm-5.3-flash: input $0.15 → $0.0356, output $0.5 → $0.0815 (per Mtok)</li><li>openrouter/~deepseek/deepseek-v4-flash-latest: input $0.04532 → $0.0456, output $0.13596 → $0.27 (per Mtok)</li><li>openrouter/~z-ai/glm-latest: input $0.0699 → $0.0698, output $1.4 → $1.32 (per Mtok)</li></ul>]]></description>
+  </item>
   <item>
     <title>Model changes – 2026-11-29 (55 models)</title>
     <link>https://xlrl.github.io/model-prices/</link>
