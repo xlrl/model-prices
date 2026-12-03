@@ -4,7 +4,14 @@
   <title>Model price history</title>
   <link>https://xlrl.github.io/model-prices/</link>
   <description>Price changes tracked for LLM API models.</description>
-  <lastBuildDate>Wed, 02 Dec 2026 11:00:09 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 11:00:05 +0000</lastBuildDate>
+  <item>
+    <title>Model changes – 2026-12-03 (26 models)</title>
+    <link>https://xlrl.github.io/model-prices/</link>
+    <guid isPermaLink="false">model-prices-2026-12-03T11:00:05</guid>
+    <pubDate>Thu, 03 Dec 2026 11:00:05 +0000</pubDate>
+    <description><![CDATA[<ul><li>+ openrouter/deepseek/deepseek-v4.1-flash-1017:tee: added — input $0.3, output $1.2 (per Mtok)</li><li>+ openrouter/particle-ai/particle-1:free: added — input $0, output $0 (per Mtok)</li><li>+ openrouter/recursive/flint-v1.1:free: added — input $0, output $0 (per Mtok)</li><li>+ openrouter/z-ai/glm-5.3-flash:tee: added — input $0.08, output $0.5 (per Mtok)</li><li>+ openrouter/~deepseek/deepseek-flash-latest:tee: added — input $0.3, output $1.2 (per Mtok)</li><li>+ openrouter/~recursive/flint-latest:free: added — input $0, output $0 (per Mtok)</li><li>+ openrouter/~z-ai/glm-flash-latest:tee: added — input $0.08, output $0.5 (per Mtok)</li><li>+ requesty/mistral/glm-5-4: added — input $1.54, output $4.84 (per Mtok)</li><li>+ requesty/sference/mammoth-1: added — input $0.1, output $0 (per Mtok)</li><li>+ requesty/zai/glm-5.4: added — input $1.4, output $4.4 (per Mtok)</li><li>- openrouter/moonshotai/kimi-k2-0905: removed — was input $0.6, output $2.5 (per Mtok)</li><li>- openrouter/recursive/flint-v1.0:free: removed — was input $0, output $0 (per Mtok)</li><li>- openrouter/stepfun/step-5-preview: removed — was input $1, output $2.7 (per Mtok)</li><li>- openrouter/upstage/solar-mini4: removed — was input $0.05, output $0.2 (per Mtok)</li><li>- requesty/vertex/claude-sonnet-4-5@europe-west1: removed — was input $3.3, output $16.5 (per Mtok)</li><li>openrouter/deepseek/deepseek-r1-0528: input $0.5 → $0.5, output $2.18 → $2.15 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-flash-0731: input $0.0456 → $0.13, output $0.27 → $0.23 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-flash: input $0.12 → $0.09, output $0.17 → $0.18 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-pro-0813: input $0.111 → $0.281, output $4.3 → $4.4 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash: input $0.051 → $0.051, output $0.567 → $0.48 (per Mtok)</li><li>openrouter/moonshotai/kimi-k2.5: input $0.6 → $0.5, output $3 → $2.5 (per Mtok)</li><li>openrouter/qwen/qwen3.6-35b-a3b: input $0.12 → $0.116, output $0.9 → $0.867 (per Mtok)</li><li>openrouter/reflection/beam-1.0-501b-a23b: input $0.25 → $0.3, output $1 → $1 (per Mtok)</li><li>openrouter/z-ai/glm-5.3: input $0.0699 → $0.0697, output $1.4 → $1.4 (per Mtok)</li><li>openrouter/~deepseek/deepseek-pro-latest: input $0.0999 → $0.281, output $4.4 → $4.4 (per Mtok)</li><li>openrouter/~z-ai/glm-latest: input $0.4 → $1.2, output $2.464 → $4 (per Mtok)</li></ul>]]></description>
+  </item>
   <item>
     <title>Model changes – 2026-12-02 (48 models)</title>
     <link>https://xlrl.github.io/model-prices/</link>
