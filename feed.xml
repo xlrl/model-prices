@@ -4,7 +4,14 @@
   <title>Model price history</title>
   <link>https://xlrl.github.io/model-prices/</link>
   <description>Price changes tracked for LLM API models.</description>
-  <lastBuildDate>Thu, 03 Dec 2026 11:00:05 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 11:00:03 +0000</lastBuildDate>
+  <item>
+    <title>Model changes – 2026-12-04 (14 models)</title>
+    <link>https://xlrl.github.io/model-prices/</link>
+    <guid isPermaLink="false">model-prices-2026-12-04T11:00:03</guid>
+    <pubDate>Fri, 04 Dec 2026 11:00:03 +0000</pubDate>
+    <description><![CDATA[<ul><li>+ openrouter/minimax/minimax-m4: added — input $0.8, output $3.1 (per Mtok)</li><li>+ requesty/minimaxi/minimax-m4: added — input $0.8, output $3.1 (per Mtok)</li><li>- openrouter/tngtech/deepseek-r1t2-chimera: removed — was input $1, output $2.625 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-flash-0731: input $0.13 → $0.0458, output $0.23 → $0.27 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-pro-0813: input $0.281 → $0.2951, output $4.4 → $4.4 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-pro: input $0.888188 → $0.89, output $1.5082 → $1.5069 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash: input $0.051 → $0.0505, output $0.48 → $0.48 (per Mtok)</li><li>openrouter/inclusionai/ling-3.1-flash: input $0.075 → $0.3, output $0.225 → $0.9 (per Mtok)</li><li>openrouter/meta/muse-glimmer-30b: input $0.25 → $0.3, output $1.1 → $1.2 (per Mtok)</li><li>openrouter/nvidia/nemotron-3.5-lightning: input $0.05 → $0.06, output $0.16 → $0.16 (per Mtok)</li><li>openrouter/qwen/qwen3.6-35b-a3b: input $0.116 → $0.117, output $0.867 → $0.875 (per Mtok)</li><li>openrouter/ricursiveai/ripple-65b-preview: input $0.1 → $0.2, output $0.3 → $0.6 (per Mtok)</li><li>openrouter/sakana/sakana-namazu: input $0.95 → $1.9, output $4 → $6 (per Mtok)</li><li>openrouter/~deepseek/deepseek-pro-latest: input $0.281 → $0.2951, output $4.4 → $4.4 (per Mtok)</li></ul>]]></description>
+  </item>
   <item>
     <title>Model changes – 2026-12-03 (26 models)</title>
     <link>https://xlrl.github.io/model-prices/</link>
