@@ -4,7 +4,14 @@
   <link href="https://xlrl.github.io/model-prices/"/>
   <link href="https://xlrl.github.io/model-prices/atom.xml" rel="self"/>
   <id>https://xlrl.github.io/model-prices/</id>
-  <updated>2026-12-05T11:00:06Z</updated>
+  <updated>2026-12-06T11:00:07Z</updated>
+  <entry>
+    <title>Model changes – 2026-12-06 (19 models)</title>
+    <link href="https://xlrl.github.io/model-prices/"/>
+    <id>tag:model-prices,2026-12-06:2026-12-06T11:00:07</id>
+    <updated>2026-12-06T11:00:07Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;+ requesty/bedrock/glm-5.4@us-east-1: added — input $1.54, output $4.84 (per Mtok)&lt;/li&gt;&lt;li&gt;+ requesty/bedrock/glm-5.4@us-east-2: added — input $1.54, output $4.84 (per Mtok)&lt;/li&gt;&lt;li&gt;+ requesty/bedrock/glm-5.4@us-west-1: added — input $1.54, output $4.84 (per Mtok)&lt;/li&gt;&lt;li&gt;+ requesty/bedrock/glm-5.4@us-west-2: added — input $1.54, output $4.84 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/mistralai/devstral-2512: removed — was input $0.4, output $2 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/mistralai/mistral-large-2407: removed — was input $2, output $6 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/mistralai/mistral-large: removed — was input $2, output $6 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/mistralai/mistral-saba: removed — was input $0.2, output $0.6 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/mistralai/mixtral-8x22b-instruct: removed — was input $2, output $6 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/openai/gpt-3.5-turbo-0613: removed — was input $1, output $2 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/openai/gpt-3.5-turbo-16k: removed — was input $3, output $4 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/openai/gpt-4: removed — was input $30, output $60 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/deepseek/deepseek-chat: input $0.2574 → $0.32, output $1.0287 → $0.89 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/deepseek/deepseek-v3.2: input $0.259 → $0.28, output $0.8 → $0.42 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/deepseek/deepseek-v4-flash-0731: input $0.0458 → $0.06, output $0.27 → $0.18 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/deepseek/deepseek-v4-pro: input $0.3111 → $0.89, output $1.5286 → $1.5069 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/moonshotai/kimi-k3.1-pro: input $0.253 → $0.253, output $8.8 → $8.1 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/openai/gpt-oss-20b: input $0.17 → $0.03, output $0.36 → $0.13 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/qwen/qwen3.6-35b-a3b: input $0.109 → $0.113, output $0.815 → $0.85 (per Mtok)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Model changes – 2026-12-05 (27 models)</title>
     <link href="https://xlrl.github.io/model-prices/"/>
