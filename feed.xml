@@ -4,7 +4,14 @@
   <title>Model price history</title>
   <link>https://xlrl.github.io/model-prices/</link>
   <description>Price changes tracked for LLM API models.</description>
-  <lastBuildDate>Sun, 06 Dec 2026 11:00:07 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 11:00:05 +0000</lastBuildDate>
+  <item>
+    <title>Model changes – 2026-12-07 (9 models)</title>
+    <link>https://xlrl.github.io/model-prices/</link>
+    <guid isPermaLink="false">model-prices-2026-12-07T11:00:05</guid>
+    <pubDate>Mon, 07 Dec 2026 11:00:05 +0000</pubDate>
+    <description><![CDATA[<ul><li>+ openrouter/baidu/ernie-5.5-flash-preview: added — input $0.28, output $1.13 (per Mtok)</li><li>- openrouter/baidu/ernie-5.5-flash-preview:free: removed — was input $0, output $0 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-pro-0813: input $0.1307 → $0.3, output $4.4 → $4.4 (per Mtok)</li><li>openrouter/google/gemma-3-27b-it: input $0.08 → $0.08, output $0.45 → $0.16 (per Mtok)</li><li>openrouter/google/gemma-4-26b-a4b-it: input $0.0675 → $0.09, output $0.225 → $0.3 (per Mtok)</li><li>openrouter/qwen/qwen3.6-35b-a3b: input $0.113 → $0.12, output $0.85 → $0.9 (per Mtok)</li><li>openrouter/xiaomi/mimo-v2.6-flash-mopd: input $0.25 → $0.5, output $0.5 → $1 (per Mtok)</li><li>openrouter/z-ai/glm-5.3-flash: input $0.15 → $0.0356, output $0.5 → $0.0815 (per Mtok)</li><li>openrouter/~deepseek/deepseek-pro-latest: input $0.1307 → $0.3, output $4.4 → $4.4 (per Mtok)</li></ul>]]></description>
+  </item>
   <item>
     <title>Model changes – 2026-12-06 (19 models)</title>
     <link>https://xlrl.github.io/model-prices/</link>
