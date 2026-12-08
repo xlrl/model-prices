@@ -4,7 +4,14 @@
   <link href="https://xlrl.github.io/model-prices/"/>
   <link href="https://xlrl.github.io/model-prices/atom.xml" rel="self"/>
   <id>https://xlrl.github.io/model-prices/</id>
-  <updated>2026-12-07T11:00:05Z</updated>
+  <updated>2026-12-08T11:00:05Z</updated>
+  <entry>
+    <title>Model changes – 2026-12-08 (19 models)</title>
+    <link href="https://xlrl.github.io/model-prices/"/>
+    <id>tag:model-prices,2026-12-08:2026-12-08T11:00:05</id>
+    <updated>2026-12-08T11:00:05Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;+ openrouter/google/gemini-3.1-flash-lite-image:batch: added — input $0.125, output $0.75 (per Mtok)&lt;/li&gt;&lt;li&gt;+ openrouter/google/gemini-nano-banana-2.1:batch: added — input $0.75, output $3.75 (per Mtok)&lt;/li&gt;&lt;li&gt;+ openrouter/google/gemma-4-26b-a4b-it:tee: added — input $0.045, output $0.165 (per Mtok)&lt;/li&gt;&lt;li&gt;+ openrouter/inclusionai/ling-3.2-flash: added — input $0.3, output $0.9 (per Mtok)&lt;/li&gt;&lt;li&gt;+ openrouter/qwen/qwen4-35b-a3b:tee: added — input $0.039, output $0.29 (per Mtok)&lt;/li&gt;&lt;li&gt;+ openrouter/thinkingmachines/inkling-2-mini:tee: added — input $0.025, output $0.1 (per Mtok)&lt;/li&gt;&lt;li&gt;+ openrouter/z-ai/glm-5.1:tee: added — input $0.85, output $2.75 (per Mtok)&lt;/li&gt;&lt;li&gt;+ openrouter/z-ai/glm-5.2:tee: added — input $0.55, output $1.75 (per Mtok)&lt;/li&gt;&lt;li&gt;- openrouter/amazon/nova-premier-v1: removed — was input $2.5, output $12.5 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/google/gemma-4-26b-a4b-it: input $0.09 → $0.04455, output $0.3 → $0.16335 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/inclusionai/lingsante-3.1-air-vl: input $0.06 → $0.12, output $0.18 → $0.36 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/nvidia/nemotron-3-ultra-550b-a55b: input $0.5 → $0.25, output $2.15 → $2 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/openai/gpt-5.6-sol: input $5 → $5.5, output $30 → $33 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/qwen/qwen3.6-27b: input $0.25 → $0.25, output $2 → $2.43 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/qwen/qwen3.7-plus: input $0.32 → $0.2208, output $1.28 → $0.8808 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/qwen/qwen3.8-flash: input $0.15 → $0.113, output $0.47 → $0.382 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/thinkingmachines/inkling-2-mini: input $0.06 → $0.02475, output $0.24 → $0.099 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/z-ai/glm-5.3-flash: input $0.0356 → $0.0399, output $0.0815 → $0.0784 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/~z-ai/glm-flash-latest: input $0.0356 → $0.0399, output $0.0815 → $0.0784 (per Mtok)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Model changes – 2026-12-07 (9 models)</title>
     <link href="https://xlrl.github.io/model-prices/"/>
