@@ -4,7 +4,14 @@
   <title>Model price history</title>
   <link>https://xlrl.github.io/model-prices/</link>
   <description>Price changes tracked for LLM API models.</description>
-  <lastBuildDate>Wed, 09 Dec 2026 11:00:06 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 11:00:06 +0000</lastBuildDate>
+  <item>
+    <title>Model changes – 2026-12-10 (15 models)</title>
+    <link>https://xlrl.github.io/model-prices/</link>
+    <guid isPermaLink="false">model-prices-2026-12-10T11:00:06</guid>
+    <pubDate>Thu, 10 Dec 2026 11:00:06 +0000</pubDate>
+    <description><![CDATA[<ul><li>+ requesty/together/step-5: added — input $1, output $2.7 (per Mtok)</li><li>- openrouter/particle-ai/particle-1:free: removed — was input $0, output $0 (per Mtok)</li><li>- openrouter/tencent/hy4-preview: removed — was input $0.834, output $2.501 (per Mtok)</li><li>- requesty/together/deepseek-v4-pro-0813: removed — was input $1.32, output $3.96 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-flash-0731: input $0.0458 → $0.06, output $0.27 → $0.18 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-pro-0813: input $0.2787 → $0.2411, output $4.4 → $4.4 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash-1017: input $0.02 → $0.045, output $0.2 → $0.25 (per Mtok)</li><li>openrouter/nvidia/nemotron-3-ultra-550b-a55b: input $0.6 → $0.3, output $2.4 → $1.2 (per Mtok)</li><li>openrouter/nvidia/nemotron-3.5-lightning: input $0.06 → $0.025, output $0.16 → $0.1 (per Mtok)</li><li>openrouter/qwen/qwen3.5-9b: input $0.081 → $0.085, output $0.119 → $0.125 (per Mtok)</li><li>openrouter/qwen/qwen3.6-35b-a3b: input $0.12 → $0.117, output $0.9 → $0.878 (per Mtok)</li><li>openrouter/thinkingmachines/inkling: input $1 → $1.25, output $4.05 → $5.0625 (per Mtok)</li><li>openrouter/z-ai/glm-5.3-flash: input $0.042 → $0.105, output $0.184 → $0.34 (per Mtok)</li><li>openrouter/~deepseek/deepseek-pro-latest: input $0.2787 → $0.2411, output $4.4 → $4.4 (per Mtok)</li><li>openrouter/~z-ai/glm-flash-latest: input $0.0399 → $0.0356, output $0.0784 → $0.0784 (per Mtok)</li></ul>]]></description>
+  </item>
   <item>
     <title>Model changes – 2026-12-09 (26 models)</title>
     <link>https://xlrl.github.io/model-prices/</link>
