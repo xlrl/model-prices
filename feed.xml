@@ -4,7 +4,14 @@
   <title>Model price history</title>
   <link>https://xlrl.github.io/model-prices/</link>
   <description>Price changes tracked for LLM API models.</description>
-  <lastBuildDate>Sat, 12 Dec 2026 11:00:06 +0000</lastBuildDate>
+  <lastBuildDate>Sun, 13 Dec 2026 11:00:06 +0000</lastBuildDate>
+  <item>
+    <title>Model changes – 2026-12-13 (12 models)</title>
+    <link>https://xlrl.github.io/model-prices/</link>
+    <guid isPermaLink="false">model-prices-2026-12-13T11:00:06</guid>
+    <pubDate>Sun, 13 Dec 2026 11:00:06 +0000</pubDate>
+    <description><![CDATA[<ul><li>+ requesty/bedrock/gpt-6.3-astra@us-east-1: added — input $8.8, output $44 (per Mtok)</li><li>+ requesty/bedrock/gpt-6.3-astra@us-east-2: added — input $8.8, output $44 (per Mtok)</li><li>+ requesty/bedrock/gpt-6.3-astra@us-west-2: added — input $8.8, output $44 (per Mtok)</li><li>openrouter/amazon/ergo-1.0:tee: input $0.765 → $0.6375, output $2.385 → $1.9875 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash: input $0.05 → $0.0498, output $0.48 → $0.1992 (per Mtok)</li><li>openrouter/moonshotai/kimi-k3: input $0.192 → $1.5, output $15.9 → $7.5 (per Mtok)</li><li>openrouter/qwen/qwen3-vl-235b-a22b-instruct: input $0.21 → $0.2, output $1.9 → $0.88 (per Mtok)</li><li>openrouter/qwen/qwen3.6-35b-a3b: input $0.116 → $0.12, output $0.869 → $0.9 (per Mtok)</li><li>openrouter/qwen/qwen3.8-27b: input $0.04 → $0.06, output $1.35 → $1.96 (per Mtok)</li><li>openrouter/qwen/qwen4-35b-a3b:tee: input $0.039 → $0.029, output $0.29 → $0.175 (per Mtok)</li><li>openrouter/z-ai/glm-5.2: input $0.007 → $0.62, output $5.8 → $2.42 (per Mtok)</li><li>openrouter/~moonshotai/kimi-pro-latest: input $0.2403 → $0.253, output $8.1523 → $8.1 (per Mtok)</li></ul>]]></description>
+  </item>
   <item>
     <title>Model changes – 2026-12-12 (27 models)</title>
     <link>https://xlrl.github.io/model-prices/</link>
