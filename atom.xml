@@ -4,7 +4,14 @@
   <link href="https://xlrl.github.io/model-prices/"/>
   <link href="https://xlrl.github.io/model-prices/atom.xml" rel="self"/>
   <id>https://xlrl.github.io/model-prices/</id>
-  <updated>2026-12-19T11:00:06Z</updated>
+  <updated>2026-12-20T11:00:06Z</updated>
+  <entry>
+    <title>Model changes – 2026-12-20 (8 models)</title>
+    <link href="https://xlrl.github.io/model-prices/"/>
+    <id>tag:model-prices,2026-12-20:2026-12-20T11:00:06</id>
+    <updated>2026-12-20T11:00:06Z</updated>
+    <content type="html">&lt;ul&gt;&lt;li&gt;openrouter/amazon/ergo-1.0: input $0.78 → $1, output $2.34 → $3 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/deepseek/deepseek-v4.1-flash-1017: input $0.1 → $0.098, output $0.4 → $0.294 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/deepseek/deepseek-v4.1-flash-1214: input $0.15 → $0.034, output $0.6 → $0.6 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/google/gemma-3-27b-it: input $0.08 → $0.08, output $0.16 → $0.45 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/moonshotai/kimi-k2.5: input $0.5 → $0.6, output $2.5 → $3 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/qwen/qwen3.5-9b: input $0.06 → $0.085, output $0.088 → $0.125 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/qwen/qwen3.6-35b-a3b: input $0.117 → $0.12, output $0.878 → $0.9 (per Mtok)&lt;/li&gt;&lt;li&gt;openrouter/~deepseek/deepseek-flash-latest: input $0.15 → $0.034, output $0.6 → $0.6 (per Mtok)&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Model changes – 2026-12-19 (53 models)</title>
     <link href="https://xlrl.github.io/model-prices/"/>
