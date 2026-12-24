@@ -4,7 +4,14 @@
   <title>Model price history</title>
   <link>https://xlrl.github.io/model-prices/</link>
   <description>Price changes tracked for LLM API models.</description>
-  <lastBuildDate>Wed, 23 Dec 2026 11:00:08 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 11:00:06 +0000</lastBuildDate>
+  <item>
+    <title>Model changes – 2026-12-24 (17 models)</title>
+    <link>https://xlrl.github.io/model-prices/</link>
+    <guid isPermaLink="false">model-prices-2026-12-24T11:00:06</guid>
+    <pubDate>Thu, 24 Dec 2026 11:00:06 +0000</pubDate>
+    <description><![CDATA[<ul><li>+ openrouter/scaledown/toolcall-fast: added — input $0.04, output $0 (per Mtok)</li><li>+ openrouter/tencent/hy4.1-flash: added — input $0.035, output $0.1405 (per Mtok)</li><li>+ requesty/tensorx/glm-5.4: added — input $1.4, output $4.4 (per Mtok)</li><li>openrouter/amazon/ergo-1.0:batch: input $0.448 → $0.485, output $1.357 → $1.466 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4-pro: input $0.888188 → $0.89, output $1.5082 → $1.5016 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash-1017:tee: input $0.3 → $0.21, output $1.2 → $1.1 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash-1214: input $0.019 → $0.02, output $0.13 → $0.1 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash-1214:batch: input $0.028 → $0.035, output $0.107 → $0.133 (per Mtok)</li><li>openrouter/deepseek/deepseek-v4.1-flash-1214:tee: input $0.55 → $0.21, output $1.4 → $1.1 (per Mtok)</li><li>openrouter/google/gemma-3-4b-it: input $0.04 → $0.05, output $0.05 → $0.1 (per Mtok)</li><li>openrouter/juice/juice-1: input $3.2 → $4, output $17.6 → $22 (per Mtok)</li><li>openrouter/meta-llama/llama-3.1-8b-instruct: input $0.05 → $0.02, output $0.08 → $0.04 (per Mtok)</li><li>openrouter/qwen/qwen3.5-35b-a3b: input $0.15 → $0.14, output $1 → $1 (per Mtok)</li><li>openrouter/tencent/hy4-flash: input $0.07 → $0.035, output $0.281 → $0.1405 (per Mtok)</li><li>openrouter/thinkingmachines/inkling-2-mini: input $0.06 → $0.02475, output $0.24 → $0.099 (per Mtok)</li><li>openrouter/~deepseek/deepseek-flash-latest: input $0.019 → $0.02, output $0.13 → $0.1 (per Mtok)</li><li>openrouter/~deepseek/deepseek-flash-latest:tee: input $0.55 → $0.21, output $1.4 → $1.1 (per Mtok)</li></ul>]]></description>
+  </item>
   <item>
     <title>Model changes – 2026-12-23 (22 models)</title>
     <link>https://xlrl.github.io/model-prices/</link>
